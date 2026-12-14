@@ -2,6 +2,30 @@
 
 Prepared by Josh Torney. Written by the monthly venue refresh.
 
+## November 2026 register (2026-12-14)
+
+8 new venues, 8 removed (licence gone, never worked), 0 flagged to check, 245 moved or capacity updates.
+
+New:
+- Wax Wine Room, Geelong West (Pub / Hotel, priority B)
+- Last One Inn, Anglesea (Accommodation, priority B)
+- The Ol' Duke & Curry House, Portarlington (Bar, priority A)
+- Wara Sushi Corio, Corio (Restaurant / Cafe, priority B)
+- Geelong Boat Noodle 2025, Geelong West (Restaurant / Cafe, priority C)
+- Plenary Conventions (gcec) Hotels Operations, Geelong (Function / Events, priority A)
+- To Be Advised, Geelong (Restaurant / Cafe, priority B)
+- Mulline Vintners Cellar Door, Barwon Heads (Winery / Distillery, priority C)
+
+Removed:
+- Decanters By The Bay, Port Melbourne
+- Ibis Hotel Glen Waverley, Glen Waverley
+- Labaia Bar Cucina, Albert Park
+- Last One Inn, Anglesea
+- Liquoriver, Elsternwick
+- Sono Hospitality, Geelong West
+- St Domenico Pizza Bar, Richmond
+- The Little Mussel Cafe, Portarlington
+
 ## September 2026 register (2026-11-08)
 
 60 new venues, 2 removed (licence gone, never worked), 0 flagged to check, 198 moved or capacity updates.
